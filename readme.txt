@@ -2,11 +2,11 @@
 Contributors: ovesio
 Tags: woocommerce, ecommerce, intelligence, stock management, ai
 Requires at least: 5.0
-Tested up to: 6.9
-Stable tag: 1.1.7
+Tested up to: 7.1
+Stable tag: 1.1.8
 Requires PHP: 7.4
 WC requires at least: 3.0
-WC tested up to: 10.4.3
+WC tested up to: 11.0.1
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 

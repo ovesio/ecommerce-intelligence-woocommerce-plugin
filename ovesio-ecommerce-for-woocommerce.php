@@ -3,7 +3,7 @@
  * Plugin Name: Ovesio - Ecommerce Intelligence for WooCommerce
  * Plugin URI:  https://github.com/ovesio/ecommerce-intelligence-woocommerce-plugin
  * Description: Empowers your store with advanced AI-driven insights, stock management forecasting, and strategic consulting.
- * Version:     1.1.7
+ * Version:     1.1.8
  * Author:      Ovesio
  * Author URI:  https://ovesio.com
  * License:     MIT
@@ -11,7 +11,7 @@
  * Text Domain: ovesio-ecommerce-for-woocommerce
  * Domain Path: /languages
  * WC requires at least: 3.0
- * WC tested up to: 10.4.3
+ * WC tested up to: 11.0.1
  * Requires Plugins: woocommerce
  */
 
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'OVESIO_ECOMMERCE_VERSION' ) ) {
-	define( 'OVESIO_ECOMMERCE_VERSION', '1.1.7' );
+	define( 'OVESIO_ECOMMERCE_VERSION', '1.1.8' );
 }
 
 if ( ! defined( 'OVESIO_ECOMMERCE_PLUGIN_DIR' ) ) {
